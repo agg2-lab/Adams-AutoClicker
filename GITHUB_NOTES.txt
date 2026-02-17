@@ -1,0 +1,19 @@
+Files in this folder are safe to commit to GitHub.
+
+Included:
+- main.py
+- build_exe.ps1
+- requirements.txt
+- README.md
+- app_icon.ico
+- app_icon.png
+
+Do NOT commit generated artifacts:
+- build/
+- dist/
+- __pycache__/
+- *.spec
+- get-pip.py
+
+For releases, upload the zip from:
+release/AdamsAutoClicker-v1.0.0.zip
